@@ -2,8 +2,8 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
-st.title("🎈 Streamlit 요소 데모 페이지")
-st.write("이 페이지는 Streamlit에서 자주 사용하는 다양한 요소들을 보여줍니다.")
+st.title("🎈 비만도 계산 프로그램")
+st.write("운동해서 살 빼고 건강해집시다!")
 
 
 import streamlit as st
